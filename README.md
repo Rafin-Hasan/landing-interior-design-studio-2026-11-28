@@ -12,3 +12,12 @@ A responsive, accessible single-page marketing site for a fictional interior des
 npm install
 npm run dev
 ```
+
+## Build for production
+
+```bash
+npm run build
+npm run preview
+```
+
+The optimized site is written to `dist/`.
